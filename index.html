@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - Jhon Torres</title>
+
+  <!-- Fuente Poppins desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Enlace al archivo de estilos externo -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>Jhon Torres</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>¡Hola! Soy Jhon</h2>
+    <p>Estudiante de la carrera de ingenieria de sisitemas e informatica.</p>
+  </section>
+
+  <section id="sobre-mi" class="mostrar">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img/image.png" alt="Foto de Jhon Torres" class="foto-perfil" />
+      <div class="descripcion">
+        <p>¡Hola! Soy <strong>jhon torres</strong>, soy estudiante de la carrera de Ingeniería de Sistemas e Informática en Universidad Continental . Me encuentro en constante formación y crecimiento dentro del mundo de la tecnología, con un fuerte interés en áreas como el desarrollo de software, bases de datos, redes, inteligencia artificial y ciberseguridad.</p>
+        <p></p>
+      </div>
+    </div>
+  </section>
+  
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="proyecto">
+      <img src="img/Captura de pantalla 2025-08-20 131149.png" alt="Captura del Proyecto 1" />
+      <h3>app</h3>
+      <p>Diseño de una app en inventor.</p>
+      <a href="#" target="_blank">Ver Demo</a>
+      <a href="#" target="_blank">Código Fuente</a>
+    </div>
+    <div class="proyecto">
+      <img src="img/Captura de pantalla 2025-08-20 125925.png" alt="Captura del Proyecto 2" />
+      <h3>app movile</h3>
+      <p>interactivo para usuarios mayores de 18 años.</p>
+      <a href="#" target="_blank"></a>
+      <a href="#" target="_blank"></a>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>Editor</li>
+      <li>Eficaz</li>
+      <li>Estratega en tiempo real tipo MOBA</li>
+      <li>Creatividad</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jhon Torres. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Enlace al archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
